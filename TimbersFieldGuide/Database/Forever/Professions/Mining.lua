@@ -272,8 +272,9 @@ TFG.MINING_FOREVER = {
             icon = "inv_misc_powder_iron",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273097,
+                    location = "Relic Guardian, Excavation Site: Wetlands",
                 },
             },
             product = { item_id = 279948, qty = 1 },

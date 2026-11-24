@@ -2863,8 +2863,9 @@ TFG.LEATHERWORKING_FOREVER = {
             icon = "inv_helmet_15",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 252814,
+                    location = "Lorgus Jett, Blackfathom Deeps",
                 },
             },
             product = { item_id = 252512, qty = 1 },
@@ -3765,6 +3766,24 @@ TFG.LEATHERWORKING_FOREVER = {
         },
     },
     [165] = {
+        {
+            spell_id = 1294289,
+            name = "Centaur Hoofwarmers",
+            categories = { "Leather Boots" },
+            icon = "inv_boots_05",
+            source = {
+                {
+                    type = "Item",
+                    item_id = 274491,
+                },
+            },
+            product = { item_id = 274490, qty = 1 },
+            materials = {
+                { item_id = 4304, qty = 12 },
+                { item_id = 8343, qty = 2 },
+            },
+            levels = { 165, 170, 175, 180 },
+        },
         {
             spell_id = 21943,
             name = "Gloves of the Greatfather",

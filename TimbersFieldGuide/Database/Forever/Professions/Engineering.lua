@@ -3020,6 +3020,24 @@ TFG.ENGINEERING_FOREVER = {
             },
             levels = { 225, 245, 255, 265 },
         },
+        {
+            spell_id = 13240,
+            name = "The Mortar: Reloaded",
+            categories = { "Explosives" },
+            icon = "inv_musket_01",
+            source = {
+                {
+                    type = "Recipe",
+                    location = "Learned with Goblin Mortar",
+                },
+            },
+            product = { item_id = 10577, qty = 1 },
+            materials = {
+                { item_id = 10577, qty = 1 },
+                { item_id = 3860, qty = 1 },
+                { item_id = 10505, qty = 3 },
+            },
+        },
     },
     [230] = {
         {
@@ -4927,18 +4945,6 @@ TFG.ENGINEERING_FOREVER = {
                 { item_id = 2996, qty = 1 },
             },
             levels = { 0, 130, 142, 155 },
-        },
-        {
-            spell_id = 13240,
-            name = "The Mortar: Reloaded",
-            categories = { "Explosives" },
-            icon = "inv_musket_01",
-            product = { item_id = 10577, qty = 1 },
-            materials = {
-                { item_id = 10577, qty = 1 },
-                { item_id = 3860, qty = 1 },
-                { item_id = 10505, qty = 3 },
-            },
         },
         {
             spell_id = 20219,

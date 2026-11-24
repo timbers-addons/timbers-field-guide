@@ -478,7 +478,7 @@ TFG.COOKING_FOREVER = {
         {
             spell_id = 6499,
             name = "Boiled Clams",
-            categories = { "Everyday Meals" },
+            categories = { "Stamina Food" },
             icon = "inv_misc_shell_02",
             source = {
                 {
@@ -1029,7 +1029,7 @@ TFG.COOKING_FOREVER = {
         {
             spell_id = 6501,
             name = "Clam Chowder",
-            categories = { "Everyday Meals" },
+            categories = { "Stamina Food" },
             icon = "inv_potion_01",
             source = {
                 {
@@ -1338,7 +1338,7 @@ TFG.COOKING_FOREVER = {
         {
             spell_id = 6500,
             name = "Goblin Deviled Clams",
-            categories = { "Everyday Meals" },
+            categories = { "Stamina Food" },
             icon = "inv_misc_shell_01",
             source = {
                 {
@@ -1590,7 +1590,7 @@ TFG.COOKING_FOREVER = {
         {
             spell_id = 7213,
             name = "Giant Clam Scorcho",
-            categories = { "Everyday Meals" },
+            categories = { "Stamina Food" },
             icon = "inv_ammo_firetar",
             source = {
                 {
@@ -2327,7 +2327,7 @@ TFG.COOKING_FOREVER = {
         {
             spell_id = 20626,
             name = "Undermine Clam Chowder",
-            categories = { "Everyday Meals" },
+            categories = { "Stamina Food" },
             icon = "inv_drink_17",
             source = {
                 {
@@ -2537,7 +2537,7 @@ TFG.COOKING_FOREVER = {
         {
             spell_id = 1250158,
             name = "Clam Linguine",
-            categories = { "Everyday Meals" },
+            categories = { "Stamina Food" },
             icon = "inv_misc_bowl_01",
             source = {
                 {

@@ -132,6 +132,13 @@ TFG.TAILORING_FOREVER = {
                 {
                     type = "Trainer",
                     cost = 10,
+                    location = "Me'lynn, Darnassus",
+                    position = { map = 1457, x = 63.4, y = 22.2 },
+                    faction = "Alliance",
+                },
+                {
+                    type = "Trainer",
+                    cost = 10,
                     location = "Jormund Stonebrow, Ironforge",
                     position = { map = 1455, x = 43.4, y = 28.7 },
                     faction = "Alliance",
@@ -900,6 +907,13 @@ TFG.TAILORING_FOREVER = {
                 {
                     type = "Trainer",
                     cost = 500,
+                    location = "Me'lynn, Darnassus",
+                    position = { map = 1457, x = 63.4, y = 22.2 },
+                    faction = "Alliance",
+                },
+                {
+                    type = "Trainer",
+                    cost = 500,
                     location = "Jormund Stonebrow, Ironforge",
                     position = { map = 1455, x = 43.4, y = 28.7 },
                     faction = "Alliance",
@@ -1538,8 +1552,9 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_chest_cloth_32",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 253902,
+                    location = "Rethilgore, Shadowfang Keep",
                 },
             },
             product = { item_id = 253901, qty = 1 },
@@ -6622,8 +6637,9 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_gauntlets_11",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 254096,
+                    location = "Drakes, The Temple of Atal'Hakkar",
                 },
             },
             product = { item_id = 254095, qty = 1 },

@@ -2475,8 +2475,9 @@ TFG.BLACKSMITHING_FOREVER = {
             icon = "inv_helmet_37",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 251354,
+                    location = "Hamhock, Stormwind Stockade",
                 },
             },
             product = { item_id = 250502, qty = 1 },
@@ -2636,8 +2637,9 @@ TFG.BLACKSMITHING_FOREVER = {
             icon = "inv_misc_armorkit_01",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 6044,
+                    location = "Twilight Loreseeker, Blackfathom Deeps",
                 },
             },
             product = { item_id = 6042, qty = 1 },
@@ -3146,8 +3148,9 @@ TFG.BLACKSMITHING_FOREVER = {
             icon = "inv_sword_36",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 3866,
+                    location = "Twilight Aquamancer, Blackfathom Deeps",
                 },
             },
             product = { item_id = 3850, qty = 1 },
@@ -4633,6 +4636,26 @@ TFG.BLACKSMITHING_FOREVER = {
             },
             levels = { 200 },
             cap = 300,
+        },
+    },
+    [205] = {
+        {
+            spell_id = 9957,
+            name = "Orcish War Leggings",
+            categories = { "Mail Legguards" },
+            icon = "inv_pants_03",
+            source = {
+                {
+                    type = "Item",
+                    item_id = 7994,
+                },
+            },
+            product = { item_id = 7929, qty = 1 },
+            materials = {
+                { item_id = 3860, qty = 12 },
+                { item_id = 7067, qty = 1 },
+            },
+            levels = { 205, 225, 235, 245 },
         },
     },
     [210] = {
@@ -8788,18 +8811,6 @@ TFG.BLACKSMITHING_FOREVER = {
                 { item_id = 4338, qty = 4 },
             },
             levels = { 0, 215, 225, 235 },
-        },
-        {
-            spell_id = 9957,
-            name = "Orcish War Leggings",
-            categories = { "Mail Legguards" },
-            icon = "inv_pants_03",
-            product = { item_id = 7929, qty = 1 },
-            materials = {
-                { item_id = 3860, qty = 12 },
-                { item_id = 7067, qty = 1 },
-            },
-            levels = { 0, 225, 235, 245 },
         },
         {
             spell_id = 9979,
