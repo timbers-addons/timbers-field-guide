@@ -682,8 +682,9 @@ TFG.FIRST_AID_FOREVER = {
             icon = "inv_10_alchemy_incenseholder_color1",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273118,
+                    location = "Doctor Theolen Krastinov, Scholomance",
                 },
             },
             product = { item_id = 279951, qty = 1 },

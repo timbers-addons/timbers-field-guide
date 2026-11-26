@@ -8282,8 +8282,9 @@ TFG.BLACKSMITHING_FOREVER = {
             icon = "inv_mace_1h_blacksmithing_b_01_black",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273113,
+                    location = "Golem Lord Argelmach, Blackrock Depths",
                 },
             },
             product = { item_id = 279955, qty = 1 },

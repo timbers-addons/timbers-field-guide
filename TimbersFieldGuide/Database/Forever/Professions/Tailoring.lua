@@ -8473,8 +8473,9 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_tailoring_80_tidespraylinen",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273124,
+                    location = "Baroness Anastari, Stratholme",
                 },
             },
             product = { item_id = 279959, qty = 1 },

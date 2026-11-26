@@ -509,8 +509,9 @@ TFG.MINING_FOREVER = {
             icon = "inv_blacksmithingalloys_red",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273122,
+                    location = "Ambassador Flamelash, Blackrock Depths",
                 },
             },
             product = { item_id = 279952, qty = 1 },

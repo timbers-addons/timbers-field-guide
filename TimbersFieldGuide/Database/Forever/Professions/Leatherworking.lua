@@ -9571,8 +9571,9 @@ TFG.LEATHERWORKING_FOREVER = {
             icon = "inv_tailoring_modifiedcraftingreagent_orange",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273121,
+                    location = "Vectus, Scholomance",
                 },
             },
             product = { item_id = 279945, qty = 1 },

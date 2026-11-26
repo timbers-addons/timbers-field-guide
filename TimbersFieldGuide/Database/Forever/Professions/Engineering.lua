@@ -4313,8 +4313,9 @@ TFG.ENGINEERING_FOREVER = {
             icon = "inv_10_specialization_professionbook_engineering_color1",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273117,
+                    location = "Ezra Grimm, Stratholme",
                 },
             },
             product = { item_id = 279989, qty = 1 },

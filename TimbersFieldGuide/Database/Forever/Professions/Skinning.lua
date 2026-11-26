@@ -239,8 +239,9 @@ TFG.SKINNING_FOREVER = {
             icon = "inv_misc_kobysstools_knifetrap_color3",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273109,
+                    location = "The Beast, Blackrock Spire",
                 },
             },
             product = { item_id = 279938, qty = 1 },

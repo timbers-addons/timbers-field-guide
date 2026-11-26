@@ -3438,8 +3438,9 @@ TFG.ALCHEMY_FOREVER = {
             icon = "10prof_portabletable_alchemy01",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273112,
+                    location = "Ras Frostwhisper, Scholomance",
                 },
             },
             product = { item_id = 279990, qty = 1 },

@@ -490,8 +490,9 @@ TFG.HERBALISM_FOREVER = {
             icon = "inv_farm_herbseed",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273120,
+                    location = "Tendris Warpwood, Dire Maul",
                 },
             },
             product = { item_id = 279947, qty = 1 },

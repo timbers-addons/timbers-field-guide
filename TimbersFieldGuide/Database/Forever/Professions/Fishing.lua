@@ -340,8 +340,9 @@ TFG.FISHING_FOREVER = {
             icon = "inv_fishingchair",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273119,
+                    location = "Jammal'an the Prophet, The Temple of Atal'Hakkar",
                 },
             },
             product = { item_id = 279966, qty = 1 },

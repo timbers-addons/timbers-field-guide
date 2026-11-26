@@ -3512,8 +3512,9 @@ TFG.ENCHANTING_FOREVER = {
             icon = "inv_enchanting_modifiedcraftingreagent_indigo",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273116,
+                    location = "Nanaya, The Shaper's Terrace",
                 },
             },
             product = { item_id = 279987, qty = 1 },

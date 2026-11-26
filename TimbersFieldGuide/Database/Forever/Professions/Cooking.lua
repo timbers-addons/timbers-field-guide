@@ -2052,8 +2052,9 @@ TFG.COOKING_FOREVER = {
             icon = "inv_camelot_camping_welcomingcampfire",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273101,
+                    location = "Slavecrusher Grox, Krol'dok Stronghold",
                 },
             },
             product = { item_id = 279974, qty = 1 },
@@ -2776,8 +2777,9 @@ TFG.COOKING_FOREVER = {
             icon = "achievement_cooking_masteroftheoven",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 273115,
+                    location = "Quartermaster Zigris, Blackrock Spire",
                 },
             },
             product = { item_id = 279982, qty = 1 },
