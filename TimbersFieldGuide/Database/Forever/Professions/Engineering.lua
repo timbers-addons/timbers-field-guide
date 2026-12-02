@@ -138,7 +138,7 @@ TFG.ENGINEERING_FOREVER = {
             },
             product = { item_id = 260784, qty = 1 },
             materials = {
-                { item_id = 2570, qty = 1 },
+                { item_id = 2589, qty = 1 },
                 { item_id = 249409, qty = 1 },
             },
             levels = { 25, 25, 27, 30 },
@@ -273,7 +273,7 @@ TFG.ENGINEERING_FOREVER = {
                 { item_id = 2840, qty = 1 },
                 { item_id = 4359, qty = 1 },
                 { item_id = 4357, qty = 2 },
-                { item_id = 2570, qty = 1 },
+                { item_id = 2589, qty = 1 },
                 { item_id = 260784, qty = 2 },
             },
             levels = { 55, 55, 60, 65 },

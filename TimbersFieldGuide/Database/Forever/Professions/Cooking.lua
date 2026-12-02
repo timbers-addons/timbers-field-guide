@@ -342,8 +342,8 @@ TFG.COOKING_FOREVER = {
             },
             product = { item_id = 263509, qty = 1 },
             materials = {
-                { item_id = 6889, qty = 2 },
-                { item_id = 10284, qty = 1 },
+                { item_id = 6889, qty = 1 },
+                { item_id = 2678, qty = 1 },
             },
             levels = { 25, 30, 37, 45 },
         },
@@ -430,7 +430,7 @@ TFG.COOKING_FOREVER = {
             product = { item_id = 263512, qty = 1 },
             materials = {
                 { item_id = 2675, qty = 1 },
-                { item_id = 10284, qty = 1 },
+                { item_id = 2678, qty = 1 },
             },
             levels = { 35, 40, 47, 55 },
         },
