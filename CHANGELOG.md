@@ -1,5 +1,15 @@
 # Changelog
 
+## v2026.12.02 (2026-12-02)
+
+- Forever: 70938 data and new scans (Red Woolen Boots and Hands of Darkness drops in Redridge, Stondry Darkhammer's hammer plans, Wetlands trainers and cooking quests, bags cost one more cloth, Draught of Water Walking out of Unknown)
+- Forever: Recipe: Draught of Water Walking is fished in Mount Hyjal
+- Forever: recipe drops in Blackfathom Deeps, Shadowfang Keep, the Stockade, Sunken Temple and the Wetlands excavation, Taladan and Me'lynn in Darnassus, Orcish War Leggings and Centaur Hoofwarmers, clam recipes are Stamina Food, The Mortar: Reloaded comes with Goblin Mortar
+- Forever: Tier 3 blueprints drop from dungeon bosses (Scholomance, Blackrock Depths, Stratholme, Dire Maul, Blackrock Spire, Shaper's Terrace, Krol'dok Stronghold, Sunken Temple)
+- Forever: December 1 hotfixes, Pincer Bites and Skywall Souffle take Mild Spices, SAF-T Tabs and SAF-T Copper Bomb take Linen Cloth
+- Bumped version to v2026.12.02
+
+
 ## v2026.11.12 (2026-11-12)
 
 - Conjure spells and other class spells that make an item show it in the tooltip and popup
