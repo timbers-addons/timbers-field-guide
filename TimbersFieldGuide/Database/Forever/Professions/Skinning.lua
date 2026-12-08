@@ -18,6 +18,13 @@ TFG.SKINNING_FOREVER = {
                 {
                     type = "Trainer",
                     cost = 10,
+                    location = "Terunne Bearshaper, Teldrassil",
+                    position = { map = 1438, x = 59.4, y = 38.7 },
+                    faction = "Alliance",
+                },
+                {
+                    type = "Trainer",
+                    cost = 10,
                     location = "Radnaal Maneweaver, Teldrassil",
                     position = { map = 1438, x = 42.2, y = 49.9 },
                     faction = "Alliance",
@@ -59,6 +66,13 @@ TFG.SKINNING_FOREVER = {
                 {
                     type = "Trainer",
                     cost = 100,
+                },
+                {
+                    type = "Quest",
+                    location = "Lyreena Duskblade, Teldrassil",
+                    faction = "Alliance",
+                    quest_id = 97949,
+                    quest_name = "Camping 101: Skinning",
                 },
             },
             product = { item_id = 279979, qty = 1 },

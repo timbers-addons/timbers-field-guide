@@ -2477,7 +2477,7 @@ TFG.BLACKSMITHING_FOREVER = {
                 {
                     type = "Drop",
                     item_id = 251354,
-                    location = "Hamhock, Stormwind Stockade",
+                    location = "Dungeon bosses: The Stockade, Blackfathom Deeps, Gnomeregan, Razorfen Kraul, Scarlet Monastery",
                 },
             },
             product = { item_id = 250502, qty = 1 },
@@ -2639,7 +2639,7 @@ TFG.BLACKSMITHING_FOREVER = {
                 {
                     type = "Drop",
                     item_id = 6044,
-                    location = "Twilight Loreseeker, Blackfathom Deeps",
+                    location = "World Drop",
                 },
             },
             product = { item_id = 6042, qty = 1 },
@@ -3150,7 +3150,7 @@ TFG.BLACKSMITHING_FOREVER = {
                 {
                     type = "Drop",
                     item_id = 3866,
-                    location = "Twilight Aquamancer, Blackfathom Deeps",
+                    location = "World Drop",
                 },
             },
             product = { item_id = 3850, qty = 1 },

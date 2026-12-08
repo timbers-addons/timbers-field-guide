@@ -125,6 +125,13 @@ TFG.LEATHERWORKING_FOREVER = {
                 {
                     type = "Trainer",
                     cost = 10,
+                    location = "Nadyia Maneweaver, Teldrassil",
+                    position = { map = 1438, x = 41.8, y = 49.4 },
+                    faction = "Alliance",
+                },
+                {
+                    type = "Trainer",
+                    cost = 10,
                     location = "Simon Tanner, Stormwind City",
                     position = { map = 1453, x = 71.8, y = 62.8 },
                     faction = "Alliance",
@@ -171,6 +178,13 @@ TFG.LEATHERWORKING_FOREVER = {
                 {
                     type = "Trainer",
                     cost = 100,
+                },
+                {
+                    type = "Quest",
+                    location = "Lyreena Duskblade, Teldrassil",
+                    faction = "Alliance",
+                    quest_id = 97946,
+                    quest_name = "Camping 101: Leatherworking",
                 },
                 {
                     type = "Quest",
@@ -2865,7 +2879,7 @@ TFG.LEATHERWORKING_FOREVER = {
                 {
                     type = "Drop",
                     item_id = 252814,
-                    location = "Lorgus Jett, Blackfathom Deeps",
+                    location = "Dungeon bosses: The Stockade, Blackfathom Deeps, Gnomeregan, Razorfen Kraul, Scarlet Monastery",
                 },
             },
             product = { item_id = 252512, qty = 1 },

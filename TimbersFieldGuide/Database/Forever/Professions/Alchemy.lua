@@ -311,8 +311,25 @@ TFG.ALCHEMY_FOREVER = {
             icon = "trade_alchemy_dpotion_d12",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 250982,
+                    location = "Bloodfeather Harpy, Teldrassil",
+                    position = { map = 1438, x = 36.4, y = 39 },
+                },
+                {
+                    type = "Drop",
+                    item_id = 250982,
+                    location = "Windfury Wind Witch, Mulgore",
+                },
+                {
+                    type = "Drop",
+                    item_id = 250982,
+                    location = "Windmistress Gaedress, Teldrassil",
+                },
+                {
+                    type = "Drop",
+                    item_id = 250982,
+                    location = "Hatescreech, Teldrassil",
                 },
             },
             product = { item_id = 250938, qty = 1 },
@@ -503,8 +520,9 @@ TFG.ALCHEMY_FOREVER = {
             icon = "inv_potion_95",
             source = {
                 {
-                    type = "Item",
+                    type = "Drop",
                     item_id = 2555,
+                    location = "World Drop",
                 },
             },
             product = { item_id = 2459, qty = 1 },
@@ -1482,6 +1500,26 @@ TFG.ALCHEMY_FOREVER = {
                     type = "Drop",
                     item_id = 288206,
                     location = "Fishing, Mount Hyjal",
+                },
+                {
+                    type = "Drop",
+                    item_id = 288206,
+                    location = "Fishing, Feralas",
+                },
+                {
+                    type = "Drop",
+                    item_id = 288206,
+                    location = "Fishing, Tanaris",
+                },
+                {
+                    type = "Drop",
+                    item_id = 288206,
+                    location = "Fishing, Deadwind Pass",
+                },
+                {
+                    type = "Drop",
+                    item_id = 288206,
+                    location = "Fishing, Winterspring",
                 },
             },
             product = { item_id = 8827, qty = 1 },

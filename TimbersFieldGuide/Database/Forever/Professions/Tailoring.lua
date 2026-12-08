@@ -1554,7 +1554,7 @@ TFG.TAILORING_FOREVER = {
                 {
                     type = "Drop",
                     item_id = 253902,
-                    location = "Rethilgore, Shadowfang Keep",
+                    location = "Dungeon bosses: Ragefire Chasm, The Deadmines, Wailing Caverns, Shadowfang Keep",
                 },
             },
             product = { item_id = 253901, qty = 1 },
@@ -1727,8 +1727,7 @@ TFG.TAILORING_FOREVER = {
                 {
                     type = "Drop",
                     item_id = 4345,
-                    location = "Murloc Minor Tidecaller, Redridge Mountains",
-                    position = { map = 1433, x = 43.5, y = 71.3 },
+                    location = "World Drop",
                 },
             },
             product = { item_id = 4313, qty = 1 },
@@ -2906,8 +2905,7 @@ TFG.TAILORING_FOREVER = {
                 {
                     type = "Drop",
                     item_id = 7092,
-                    location = "Blackrock Tracker, Redridge Mountains",
-                    position = { map = 1433, x = 32.1, y = 9.3 },
+                    location = "World Drop",
                 },
             },
             product = { item_id = 7047, qty = 1 },
@@ -6298,8 +6296,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_misc_bag_cenarionherbbag",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 22310,
+                    cost = 20000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Friendly" },
                 },
             },
             product = { item_id = 22251, qty = 1 },
@@ -6639,7 +6640,7 @@ TFG.TAILORING_FOREVER = {
                 {
                     type = "Drop",
                     item_id = 254096,
-                    location = "Drakes, The Temple of Atal'Hakkar",
+                    location = "Dungeon bosses: Uldaman, Zul'Farrak, Maraudon, The Temple of Atal'Hakkar, Blackrock Depths",
                 },
             },
             product = { item_id = 254095, qty = 1 },
@@ -7233,8 +7234,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_misc_bag_satchelofcenarius",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 22312,
+                    cost = 50000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Revered" },
                 },
             },
             product = { item_id = 22252, qty = 1 },
@@ -7660,8 +7664,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_gauntlets_17",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 275583,
+                    cost = 75000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Friendly" },
                 },
             },
             product = { item_id = 275607, qty = 1 },
@@ -7680,8 +7687,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_gauntlets_18",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 275580,
+                    cost = 75000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Friendly" },
                 },
             },
             product = { item_id = 275604, qty = 1 },
@@ -7745,8 +7755,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_belt_03",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 275584,
+                    cost = 75000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Honored" },
                 },
             },
             product = { item_id = 275608, qty = 1 },
@@ -7765,8 +7778,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_belt_25",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 275581,
+                    cost = 75000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Honored" },
                 },
             },
             product = { item_id = 275605, qty = 1 },
@@ -7881,8 +7897,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_boots_cloth_01",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 275585,
+                    cost = 75000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Honored" },
                 },
             },
             product = { item_id = 275609, qty = 1 },
@@ -7924,8 +7943,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_boots_cloth_04",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 275582,
+                    cost = 75000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Honored" },
                 },
             },
             product = { item_id = 275606, qty = 1 },
@@ -8337,8 +8359,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_misc_cape_17",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 22683,
+                    cost = 90000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Revered" },
                 },
             },
             product = { item_id = 22660, qty = 1 },
@@ -8690,8 +8715,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_crown_01",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 22773,
+                    cost = 50000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Honored" },
                 },
             },
             product = { item_id = 22757, qty = 1 },
@@ -8710,8 +8738,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_shoulder_18",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 22772,
+                    cost = 50000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Friendly" },
                 },
             },
             product = { item_id = 22758, qty = 1 },
@@ -8729,8 +8760,11 @@ TFG.TAILORING_FOREVER = {
             icon = "inv_chest_plate07",
             source = {
                 {
-                    type = "Item",
+                    type = "Vendor",
                     item_id = 22774,
+                    cost = 50000,
+                    location = "Mishta, Silithus",
+                    reputation = { faction = "Cenarion Circle", standing = "Revered" },
                 },
             },
             product = { item_id = 22756, qty = 1 },

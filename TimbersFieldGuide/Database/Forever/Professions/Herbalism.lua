@@ -36,6 +36,13 @@ TFG.HERBALISM_FOREVER = {
                 {
                     type = "Trainer",
                     cost = 10,
+                    location = "Eleyna Duskbreeze, Teldrassil",
+                    position = { map = 1438, x = 59.8, y = 41.5 },
+                    faction = "Alliance",
+                },
+                {
+                    type = "Trainer",
+                    cost = 10,
                     location = "Malorne Bladeleaf, Teldrassil",
                     position = { map = 1438, x = 57.7, y = 60.7 },
                     faction = "Alliance",

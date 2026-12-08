@@ -359,6 +359,16 @@ TFG.COOKING_FOREVER = {
                     location = "Ishamuhale, The Barrens",
                     position = { map = 1413, x = 59.7, y = 30.3 },
                 },
+                {
+                    type = "Drop",
+                    item_id = 250187,
+                    location = "Mottled Raptor, Wetlands",
+                },
+                {
+                    type = "Drop",
+                    item_id = 250187,
+                    location = "Sunscale Screecher, The Barrens",
+                },
             },
             product = { item_id = 250079, qty = 1 },
             materials = {
