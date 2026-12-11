@@ -1351,7 +1351,7 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250347, qty = 1 },
             materials = {
-                { item_id = 8836, qty = 3 },
+                { item_id = 8836, qty = 2 },
                 { item_id = 8831, qty = 2 },
                 { item_id = 8925, qty = 1 },
             },
@@ -1482,8 +1482,8 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250341, qty = 1 },
             materials = {
-                { item_id = 8839, qty = 3 },
-                { item_id = 8836, qty = 2 },
+                { item_id = 8839, qty = 2 },
+                { item_id = 8836, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
             levels = { 175, 180, 182, 185 },
@@ -1748,7 +1748,7 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250333, qty = 1 },
             materials = {
-                { item_id = 8836, qty = 3 },
+                { item_id = 8836, qty = 2 },
                 { item_id = 8831, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
@@ -1812,7 +1812,7 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250335, qty = 1 },
             materials = {
-                { item_id = 8838, qty = 4 },
+                { item_id = 8838, qty = 3 },
                 { item_id = 8925, qty = 1 },
             },
             levels = { 200, 205, 207, 210 },
@@ -2390,7 +2390,7 @@ TFG.ALCHEMY_FOREVER = {
             product = { item_id = 246948, qty = 1 },
             materials = {
                 { item_id = 3819, qty = 4 },
-                { item_id = 8846, qty = 2 },
+                { item_id = 8846, qty = 1 },
                 { item_id = 3372, qty = 1 },
             },
             levels = { 250, 260, 265, 270 },
@@ -2446,7 +2446,7 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 9264, qty = 1 },
             materials = {
-                { item_id = 8845, qty = 3 },
+                { item_id = 8845, qty = 2 },
                 { item_id = 8925, qty = 1 },
             },
             levels = { 250, 265, 285, 305 },
@@ -2470,7 +2470,7 @@ TFG.ALCHEMY_FOREVER = {
             product = { item_id = 250329, qty = 1 },
             materials = {
                 { item_id = 13464, qty = 2 },
-                { item_id = 8838, qty = 4 },
+                { item_id = 8838, qty = 2 },
                 { item_id = 8925, qty = 1 },
             },
             levels = { 250, 255, 257, 260 },
@@ -2545,7 +2545,7 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 13442, qty = 1 },
             materials = {
-                { item_id = 8846, qty = 3 },
+                { item_id = 8846, qty = 2 },
                 { item_id = 8925, qty = 1 },
             },
             levels = { 255, 270, 290, 310 },
@@ -2567,8 +2567,8 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 13443, qty = 1 },
             materials = {
-                { item_id = 8838, qty = 2 },
-                { item_id = 8839, qty = 2 },
+                { item_id = 8838, qty = 1 },
+                { item_id = 8839, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
             levels = { 260, 275, 295, 315 },
@@ -2730,7 +2730,7 @@ TFG.ALCHEMY_FOREVER = {
             product = { item_id = 250328, qty = 1 },
             materials = {
                 { item_id = 13463, qty = 3 },
-                { item_id = 8846, qty = 2 },
+                { item_id = 8846, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
             levels = { 275, 280, 282, 285 },
@@ -2753,7 +2753,7 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250350, qty = 1 },
             materials = {
-                { item_id = 8846, qty = 3 },
+                { item_id = 8846, qty = 2 },
                 { item_id = 8845, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
@@ -2777,9 +2777,9 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250338, qty = 1 },
             materials = {
-                { item_id = 13463, qty = 4 },
+                { item_id = 13463, qty = 3 },
                 { item_id = 13464, qty = 2 },
-                { item_id = 18256, qty = 1 },
+                { item_id = 8925, qty = 1 },
             },
             levels = { 275, 280, 282, 285 },
         },
@@ -2801,7 +2801,7 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250348, qty = 1 },
             materials = {
-                { item_id = 13463, qty = 3 },
+                { item_id = 13463, qty = 2 },
                 { item_id = 8846, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
@@ -3082,9 +3082,9 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250337, qty = 1 },
             materials = {
-                { item_id = 13463, qty = 4 },
+                { item_id = 13463, qty = 3 },
                 { item_id = 13465, qty = 2 },
-                { item_id = 18256, qty = 1 },
+                { item_id = 8925, qty = 1 },
             },
             levels = { 280, 285, 287, 290 },
         },
@@ -3125,9 +3125,9 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250949, qty = 1 },
             materials = {
-                { item_id = 13463, qty = 3 },
+                { item_id = 13463, qty = 2 },
                 { item_id = 8838, qty = 1 },
-                { item_id = 18256, qty = 1 },
+                { item_id = 8925, qty = 1 },
             },
             levels = { 280, 285, 287, 290 },
         },
@@ -3194,8 +3194,8 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250343, qty = 1 },
             materials = {
-                { item_id = 13464, qty = 4 },
-                { item_id = 8838, qty = 2 },
+                { item_id = 13464, qty = 3 },
+                { item_id = 8838, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
             levels = { 285, 290, 292, 295 },
@@ -3219,7 +3219,7 @@ TFG.ALCHEMY_FOREVER = {
             product = { item_id = 250336, qty = 1 },
             materials = {
                 { item_id = 13464, qty = 3 },
-                { item_id = 13463, qty = 2 },
+                { item_id = 13463, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
             levels = { 285, 290, 292, 295 },
@@ -3237,7 +3237,7 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 13454, qty = 1 },
             materials = {
-                { item_id = 13463, qty = 3 },
+                { item_id = 13463, qty = 2 },
                 { item_id = 13465, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
@@ -3283,7 +3283,7 @@ TFG.ALCHEMY_FOREVER = {
             materials = {
                 { item_id = 13463, qty = 2 },
                 { item_id = 13465, qty = 1 },
-                { item_id = 18256, qty = 1 },
+                { item_id = 8925, qty = 1 },
             },
             levels = { 285, 290, 292, 295 },
         },
@@ -3421,9 +3421,9 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250943, qty = 1 },
             materials = {
-                { item_id = 13466, qty = 3 },
+                { item_id = 13466, qty = 2 },
                 { item_id = 8839, qty = 2 },
-                { item_id = 18256, qty = 1 },
+                { item_id = 8925, qty = 1 },
             },
             levels = { 290, 295, 297, 300 },
         },
@@ -3461,8 +3461,8 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 13444, qty = 1 },
             materials = {
-                { item_id = 13463, qty = 3 },
-                { item_id = 13467, qty = 2 },
+                { item_id = 13463, qty = 2 },
+                { item_id = 13467, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
             levels = { 295, 310, 330, 350 },
@@ -3507,7 +3507,7 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 250351, qty = 1 },
             materials = {
-                { item_id = 8846, qty = 3 },
+                { item_id = 8846, qty = 2 },
                 { item_id = 8839, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
@@ -3526,8 +3526,8 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 13513, qty = 1 },
             materials = {
-                { item_id = 13467, qty = 30 },
-                { item_id = 13465, qty = 10 },
+                { item_id = 13467, qty = 20 },
+                { item_id = 13465, qty = 6 },
                 { item_id = 13468, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
@@ -3546,8 +3546,8 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 13511, qty = 1 },
             materials = {
-                { item_id = 13463, qty = 30 },
-                { item_id = 13467, qty = 10 },
+                { item_id = 13463, qty = 20 },
+                { item_id = 13467, qty = 6 },
                 { item_id = 13468, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
@@ -3666,8 +3666,8 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 13512, qty = 1 },
             materials = {
-                { item_id = 13463, qty = 30 },
-                { item_id = 13465, qty = 10 },
+                { item_id = 13463, qty = 20 },
+                { item_id = 13465, qty = 6 },
                 { item_id = 13468, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
@@ -3686,8 +3686,8 @@ TFG.ALCHEMY_FOREVER = {
             },
             product = { item_id = 13510, qty = 1 },
             materials = {
-                { item_id = 8846, qty = 30 },
-                { item_id = 13423, qty = 10 },
+                { item_id = 8846, qty = 20 },
+                { item_id = 13423, qty = 6 },
                 { item_id = 13468, qty = 1 },
                 { item_id = 8925, qty = 1 },
             },
