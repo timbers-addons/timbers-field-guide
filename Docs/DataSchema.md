@@ -28,10 +28,12 @@ this client's numbers under that game's heading.
 |---|---|---|
 | `TimbersFieldGuide_Vanilla.toc` | Classic Era, Hardcore, Season of Discovery | `Database/ClassicEra` |
 | `TimbersFieldGuide_TBC.toc` | TBC Anniversary | `Database/BurningCrusade` |
-| `TimbersFieldGuide.toc` | WoW: Forever | `Database/Forever` |
+| `TimbersFieldGuide_Camelot.toc` | WoW: Forever | `Database/Forever` |
 
-The plain toc is Forever's because it is the only name that client is known to
-read. Everything outside `Database/` and the header (apart from `## Interface:`)
+`_Camelot` is Forever's suffix. The client also reads `_Forever`, but the BigWigs
+packager does not know that one and leaves 1.60.1 out of the release.
+
+Everything outside `Database/` and the header (apart from `## Interface:`)
 must be identical in all three; `Tests/Validate.ps1` fails when they differ. A
 code file added to one toc has to be added to all of them.
 

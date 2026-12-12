@@ -21,10 +21,11 @@ function Get-RelativePath {
 }
 
 # One toc per client. A client shows its own game only, so each toc loads the
-# shared code plus its own game's data and nothing else. The plain toc is
-# Forever's: it is the only name that client is known to read.
+# shared code plus its own game's data and nothing else. Forever's is _Camelot:
+# the client also reads _Forever, but the BigWigs packager does not know that
+# suffix and leaves 1.60.1 out of the release.
 $tocGames = [ordered]@{
-    "TimbersFieldGuide.toc"         = "Forever"
+    "TimbersFieldGuide_Camelot.toc" = "Forever"
     "TimbersFieldGuide_Vanilla.toc" = "ClassicEra"
     "TimbersFieldGuide_TBC.toc"     = "BurningCrusade"
 }
