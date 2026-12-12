@@ -1,5 +1,14 @@
 # Changelog
 
+## v2026.12.12 (2026-12-12)
+
+- Forever: Mishta's Cenarion Circle patterns, world drops and dungeon boss pools marked as such, more Teldrassil drops, trainers and Camping 101 quests
+- Forever: December 8 crafting cost cuts, Gyrofreeze Ice Reflector and Stormshroud Pants back on sale, Mooncloth Boots from Sacred Cloth
+- Forever: December 11 consumable changes, cheaper flasks, elixirs and potions
+- Forever toc named TimbersFieldGuide_Camelot.toc
+- Bumped version to v2026.12.12
+
+
 ## v2026.12.02 (2026-12-02)
 
 - Forever: 70938 data and new scans (Red Woolen Boots and Hands of Darkness drops in Redridge, Stondry Darkhammer's hammer plans, Wetlands trainers and cooking quests, bags cost one more cloth, Draught of Water Walking out of Unknown)
