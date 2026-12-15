@@ -8699,6 +8699,25 @@ TFG.TAILORING_FOREVER = {
             levels = { 300, 310, 317, 325 },
         },
         {
+            spell_id = 1277784,
+            name = "Shroud of Stars",
+            categories = { "Reagents" },
+            icon = "inv_fabric_celestial_cloth",
+            source = {
+                {
+                    type = "Item",
+                    item_id = 266137,
+                },
+            },
+            product = { item_id = 266150, qty = 1 },
+            materials = {
+                { item_id = 266143, qty = 1 },
+                { item_id = 14342, qty = 12 },
+                { item_id = 14048, qty = 32 },
+            },
+            levels = { 300, 315, 315, 315 },
+        },
+        {
             spell_id = 28481,
             name = "Sylvan Crown",
             categories = { "Hoods" },

@@ -7113,6 +7113,25 @@ TFG.BLACKSMITHING_FOREVER = {
             levels = { 300, 320, 330, 340 },
         },
         {
+            spell_id = 1277780,
+            name = "Dark Iron Brazier",
+            categories = { "Reagents" },
+            icon = "achievement_dungeon_blackrockcaverns",
+            source = {
+                {
+                    type = "Item",
+                    item_id = 266133,
+                },
+            },
+            product = { item_id = 266145, qty = 1 },
+            materials = {
+                { item_id = 266139, qty = 1 },
+                { item_id = 12360, qty = 12 },
+                { item_id = 11371, qty = 8 },
+            },
+            levels = { 300, 315, 315, 315 },
+        },
+        {
             spell_id = 20897,
             name = "Dark Iron Destroyer",
             categories = { "One-Handed Axes" },

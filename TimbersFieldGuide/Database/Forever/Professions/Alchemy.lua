@@ -3490,6 +3490,25 @@ TFG.ALCHEMY_FOREVER = {
             levels = { 300, 300, 300, 300 },
         },
         {
+            spell_id = 1277779,
+            name = "Blessed Moonwell Water",
+            categories = { "Reagents" },
+            icon = "inv_potion_17",
+            source = {
+                {
+                    type = "Item",
+                    item_id = 266132,
+                },
+            },
+            product = { item_id = 266144, qty = 1 },
+            materials = {
+                { item_id = 266138, qty = 1 },
+                { item_id = 13468, qty = 12 },
+                { item_id = 13463, qty = 32 },
+            },
+            levels = { 300, 315, 315, 315 },
+        },
+        {
             spell_id = 1250800,
             name = "Elixir of the Grizzly",
             categories = { "Elixirs" },

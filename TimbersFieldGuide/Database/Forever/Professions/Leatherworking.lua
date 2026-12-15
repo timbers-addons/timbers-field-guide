@@ -8755,6 +8755,25 @@ TFG.LEATHERWORKING_FOREVER = {
             levels = { 300, 320, 330, 340 },
         },
         {
+            spell_id = 1277783,
+            name = "Drums of Glory",
+            categories = { "Reagents" },
+            icon = "inv_misc_drum_01",
+            source = {
+                {
+                    type = "Item",
+                    item_id = 266136,
+                },
+            },
+            product = { item_id = 266149, qty = 1 },
+            materials = {
+                { item_id = 266142, qty = 1 },
+                { item_id = 15407, qty = 12 },
+                { item_id = 8170, qty = 48 },
+            },
+            levels = { 300, 315, 315, 315 },
+        },
+        {
             spell_id = 1306528,
             name = "Elderwild Pants",
             categories = { "Leather Legguards" },

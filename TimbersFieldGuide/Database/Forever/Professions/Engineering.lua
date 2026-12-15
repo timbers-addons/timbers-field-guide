@@ -4700,6 +4700,26 @@ TFG.ENGINEERING_FOREVER = {
             levels = { 300, 310, 317, 325 },
         },
         {
+            spell_id = 1277782,
+            name = "Moongazer's Lens",
+            categories = { "Parts" },
+            icon = "inv_engineering_90_scope_blue",
+            source = {
+                {
+                    type = "Item",
+                    item_id = 266135,
+                },
+            },
+            product = { item_id = 266147, qty = 1 },
+            materials = {
+                { item_id = 266141, qty = 1 },
+                { item_id = 16006, qty = 12 },
+                { item_id = 16000, qty = 4 },
+                { item_id = 7191, qty = 5 },
+            },
+            levels = { 300, 315, 315, 315 },
+        },
+        {
             spell_id = 1266933,
             name = "SAF-T Emergency Ripper: Everlook",
             categories = { "Consumable Devices" },

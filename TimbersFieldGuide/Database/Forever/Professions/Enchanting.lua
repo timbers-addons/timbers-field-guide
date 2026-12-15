@@ -4543,5 +4543,24 @@ TFG.ENCHANTING_FOREVER = {
             },
             levels = { 300, 310, 317, 325 },
         },
+        {
+            spell_id = 1277781,
+            name = "Wisplight Lantern",
+            categories = { "Reagents" },
+            icon = "inv_misc_trinket6oih_lanterna3",
+            source = {
+                {
+                    type = "Item",
+                    item_id = 266134,
+                },
+            },
+            product = { item_id = 266146, qty = 1 },
+            materials = {
+                { item_id = 266140, qty = 1 },
+                { item_id = 20725, qty = 12 },
+                { item_id = 16203, qty = 8 },
+            },
+            levels = { 300, 315, 315, 315 },
+        },
     },
 }
