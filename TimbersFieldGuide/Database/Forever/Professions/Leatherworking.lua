@@ -7328,7 +7328,7 @@ TFG.LEATHERWORKING_FOREVER = {
         {
             spell_id = 23703,
             name = "Might of the Timbermaw",
-            categories = { "Leather Chestguards" },
+            categories = { "Leather Belts" },
             icon = "inv_belt_09",
             source = {
                 {
